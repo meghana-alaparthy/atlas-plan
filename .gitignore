@@ -1,0 +1,25 @@
+# Build output
+target/
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+
+# Editor / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Java
+*.class
+*.jar
+*.war
+hs_err_pid*
+
+# TypeScript build info
+*.tsbuildinfo
